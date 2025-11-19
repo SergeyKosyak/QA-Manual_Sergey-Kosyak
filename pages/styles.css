@@ -1,0 +1,50 @@
+.menu {
+	display: flex;
+	align-items: center;
+	justify-content: space-around;
+	padding: 1rem;
+	background-color: grey;
+	color: darkred;
+	box-shadow: 0 10px 15px -3px rgba(0, 0, 0 / 0.1);
+	background-bottom: 4px soled #63b3ed;
+}
+a {
+	font-size: 20px
+}
+#menu {
+	font-size: 150% ;
+}
+
+h1 {
+	color: darkred;
+	text-align: center;
+	font-size: 300%;
+	line-height: 2;
+	font-family: Times new roman, sans-serif;
+}
+h2 {
+	font-size: 300%;
+	color: darkred;
+	line-height: 1;
+	text-align: center;
+}
+nav {
+	width: 1450px;
+	height:300px;
+	padding: 30px;
+	border: 3px solid;
+	border-color: brown;
+	font-weight: normal;
+	font-size: 20px;
+	line-height: 1.5;
+	text-align: justify;
+	
+}
+body {
+	background-color: lightgrey;
+}
+.audio-center {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;    
+}
